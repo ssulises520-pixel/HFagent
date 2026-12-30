@@ -1,0 +1,10 @@
+smolagents[openai]
+ddgs
+markdownify
+beautifulsoup4
+pypdf
+faster-whisper
+openpyxl
+youtube-transcript-api
+huggingface_hub
+numpy
